@@ -1,0 +1,23 @@
+# Location Index
+
+- [[chaoya|Chaoya]] *(Island)*
+  - [[camp-kuatong|Camp Kuatong]] *(Encampment)*
+  - [[jipur|Jipur]] *(Ruin)*
+- [[doruhl|Doruhl]] *(Island)*
+  - [[nig-doruhl|Nig Doruhl]] *(Kingdom)*
+- [[nantu|Nantu]] *(Island)*
+  - [[katai|Katai]] *(Town)*
+- [[pirate-isles|Pirate Isles]] *(Archipelago)*
+- [[yllin|Y'llin]] *(Island)*
+  - [[aubori|Aubori]] *(Town)*
+  - [[fernwha|Fernwha]] *(Town)*
+  - [[umbrynn|Umbrynn]] *(City)*
+    - [[goldfirn|Goldfirn]] *(District)*
+      - [[airship-docks|Airship Docks]] *(Location)*
+      - [[city-utility-corridors|City Utility Corridors]] *(Location)*
+      - [[hector-el-hasans-taphouse|Hector El Hasan's Taphouse]] *(Tavern)*
+      - [[immigration-services|Immigration Services]] *(Location)*
+      - [[jail|Jail]] *(Location)*
+      - [[karda-blackaxes-workshop|Karda Blackaxe's Workshop]] *(Location)*
+      - [[medical-pardoner|Medical Pardoner]] *(Tavern)*
+      - [[trade-hub|Trade Hub]] *(Location)*
